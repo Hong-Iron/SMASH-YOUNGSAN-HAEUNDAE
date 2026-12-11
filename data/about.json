@@ -1,0 +1,34 @@
+{
+ "region": "부산 해운대구 반송동",
+ "nameEn": "Youngsan University Haeundae Campus",
+ "added": "2026-12-11",
+ "rank": 286,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "DAEDONG",
+   "campus": "대동대학교",
+   "km": 5.3
+  },
+  {
+   "code": "CUP",
+   "campus": "부산가톨릭대학교",
+   "km": 5.6
+  },
+  {
+   "code": "BSKS",
+   "campus": "부산경상대학교",
+   "km": 6.7
+  },
+  {
+   "code": "PNU",
+   "campus": "부산대학교 부산캠퍼스",
+   "km": 6.9
+  },
+  {
+   "code": "BNUE",
+   "campus": "부산교육대학교",
+   "km": 7.9
+  }
+ ]
+}
